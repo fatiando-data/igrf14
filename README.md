@@ -3,18 +3,18 @@
 The Gauss coefficients for the International Geomagnetic Reference Field 14th
 generation. The coefficients are stored originally in a custom format ASCII
 file. Here, we'll download it and reformat it to a netCDF file, which is easier
-to load and smaller to distribute due to compression.
+to load.
 
 ![Four panels with red, blue, and white figures showing mostly white (0) for g, h, and their secular variations](preview.jpg)
 
 | | Summary |
 |--:|:--|
 | File | `igrf14.nc` |
-| Size | 0.036 Mb |
-| Version | [v1](https://github.com/fatiando-data/igrf14/releases/latest) |
+| Size | 0.044 Mb |
+| Version | [v2](https://github.com/fatiando-data/igrf14/releases/latest) |
 | License | [CC-BY](https://creativecommons.org/licenses/by/4.0/) |
-| MD5 | `md5:7e91434b7bdf437c467ae9238d92f731` |
-| SHA256 | `sha256:a56f6d1200df983ef85b2342c9563c4a7e3f30283970bf029d053c64d3963ea8` |
+| MD5 | `md5:15a7ac80f8d33c2b0e4295301cf3c56c` |
+| SHA256 | `sha256:3e7ca9d1a547306c1857658350ca5b5cee56c25b9f61a3af55e2621ac11eac66` |
 | Source | International Association of Geomagnetism and Aeronomy. (2024). IGRF-14. Zenodo. doi:[10.5281/zenodo.14218973](https://doi.org/10.5281/zenodo.14218973). |
 | Original license | CC-BY |
 | Processing code | [`prepare.ipynb`](https://nbviewer.org/github/fatiando-data/igrf14/blob/main/prepare.ipynb) |
