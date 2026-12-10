@@ -13,8 +13,8 @@ to load and smaller to distribute due to compression.
 | Size | 0.036 Mb |
 | Version | [v1](https://github.com/fatiando-data/igrf14/releases/latest) |
 | License | [CC-BY](https://creativecommons.org/licenses/by/4.0/) |
-| MD5 | `md5:de432459b317008e2e51b617ebb51c26` |
-| SHA256 | `sha256:8b9538e9f85131329651318495f605488c374b1fb79d74cb0e55dd7ad6974eac` |
+| MD5 | `md5:7e91434b7bdf437c467ae9238d92f731` |
+| SHA256 | `sha256:a56f6d1200df983ef85b2342c9563c4a7e3f30283970bf029d053c64d3963ea8` |
 | Source | International Association of Geomagnetism and Aeronomy. (2024). IGRF-14. Zenodo. doi:[10.5281/zenodo.14218973](https://doi.org/10.5281/zenodo.14218973). |
 | Original license | CC-BY |
 | Processing code | [`prepare.ipynb`](https://nbviewer.org/github/fatiando-data/igrf14/blob/main/prepare.ipynb) |
