@@ -1,21 +1,14 @@
-name: fatiando-data-CHANGEME
+name: fatiando-data-igrf14
 channels:
   - conda-forge
   - defaults
 dependencies:
-  - python==3.9
+  - python==3.14
   - pip
   - numpy
   - jupyterlab
   - matplotlib
   - xarray
   - netcdf4
-  - pyproj
-  # PyGMT for plotting
-  - pygmt==0.4.1
-  - gmt==6.2.0
   # Fatiando
   - pooch>=1.0
-  - harmonica==0.4.*
-  - verde==1.6.1
-  - boule==0.3.*

@@ -1,44 +1,39 @@
-<!--
-This is a template for datasets in the Fatiando a Terra collection.
+# IGRF14
 
-When adding a new dataset, fill out the information below. Search for all
-instances of "CHANGEME" and replace with the relevant information.
+The Gauss coefficients for the International Geomagnetic Reference Field 14th
+generation. The coefficients are stored originally in a custom format ASCII
+file. Here, we'll download it and reformat it to a netCDF file, which is easier
+to load and smaller to distribute due to compression.
 
-You probably also want to edit the conda environment.yml file to give the
-environment a new name and add/remove dependencies.
-
-You can delete this comment once done.
--->
-
-# Location - Data type
-
-CHANGEME: A few sentences about the dataset and a plot should go here.
-
-![CHANGEME: The alt text of the image.](preview.jpg)
+![Four panels with red, blue, and white figures showing mostly white (0) for g, h, and their secular variations](preview.jpg)
 
 | | Summary |
 |--:|:--|
-| File | `CHANGEME.csv` |
-| Size | CHANGEME Mb |
-| Version | [CHANGEME](https://github.com/fatiando-data/CHANGEME/releases/latest) |
-| DOI | https://doi.org/CHANGEME |
+| File | `igrf14.nc` |
+| Size | 0.036 Mb |
+| Version | [v1](https://github.com/fatiando-data/igrf14/releases/latest) |
 | License | [CC-BY](https://creativecommons.org/licenses/by/4.0/) |
-| MD5 | `md5:CHANGEME` |
-| SHA256 | `sha256:CHANGEME` |
-| Source | CHANGEME: Citation and/or link to original data source |
-| Original license | CHANGEME: License (with link) of the original source |
-| Processing code | [`prepare.ipynb`](https://nbviewer.org/github/fatiando-data/CHANGEME/blob/main/prepare.ipynb) |
+| MD5 | `md5:de432459b317008e2e51b617ebb51c26` |
+| SHA256 | `sha256:8b9538e9f85131329651318495f605488c374b1fb79d74cb0e55dd7ad6974eac` |
+| Source | International Association of Geomagnetism and Aeronomy. (2024). IGRF-14. Zenodo. doi:[10.5281/zenodo.14218973](https://doi.org/10.5281/zenodo.14218973).
+ |
+| Original license | CC-BY |
+| Processing code | [`prepare.ipynb`](https://nbviewer.org/github/fatiando-data/igrf14/blob/main/prepare.ipynb) |
 
 ## Changes made
 
 > These are the changes made to the original dataset.
 
-* CHANGEME: List here changes made to the original data.
+Reformat as a netCDF file with the 2 separate coefficients and their secular
+variations. Coefficients are 3D arrays with the epoch, degree, and order as
+dimensions. Secular variation are 2D arrays with degree and order as dimensions.
+Values where degree = 0 or degree < order are set to NaN. Metadata was added to
+the netCDF file and all data and coordinate variables.
 
 ## About this repository
 
 This is a place to format and prepare the original dataset for use in our
-tutorials and documentation.
+software, tutorials, and documentation.
 
 We include the source code that prepares the datasets for redistribution by
 filtering, standardizing, converting coordinates, compressing, etc.
